@@ -1,0 +1,205 @@
+Что такое HTML?
+A. Язык программирования
+B. Язык гипертекстовой разметки
+C. Система управления базами данных
+D. Графический редактор
+ANSWER: B
+
+Какой тег является корневым элементом HTML-документа?
+A. <head>
+B. <body>
+C. <html>
+D. <title>
+ANSWER: C
+
+Где располагается видимая часть веб-страницы?
+A. В теге <head>
+B. В теге <body>
+C. В теге <title>
+D. В теге <meta>
+ANSWER: B
+
+Какой тег используется для создания самого важного заголовка?
+A. <h6>
+B. <heading>
+C. <h1>
+D. <header>
+ANSWER: C
+
+Какой тег используется для создания абзаца?
+A. <text>
+B. <p>
+C. <paragraph>
+D. <div>
+ANSWER: B
+
+Какой атрибут используется в теге <a> для указания адреса ссылки?
+A. src
+B. link
+C. href
+D. url
+ANSWER: C
+
+Как открыть ссылку в новой вкладке?
+A. target="_self"
+B. target="_blank"
+C. target="_new"
+D. target="_top"
+ANSWER: B
+
+Какой тег используется для вставки изображения?
+A. <image>
+B. <img>
+C. <pic>
+D. <src>
+ANSWER: B
+
+Какой атрибут тега <img> содержит альтернативный текст для скринридеров?
+A. title
+B. text
+C. description
+D. alt
+ANSWER: D
+
+Какой тег создает маркированный список?
+A. <ol>
+B. <list>
+C. <ul>
+D. <li>
+ANSWER: C
+
+Какой тег создает нумерованный список?
+A. <ul>
+B. <ol>
+C. <nl>
+D. <list>
+ANSWER: B
+
+Какой тег обозначает строку в таблице?
+A. <td>
+B. <tr>
+C. <th>
+D. <table>
+ANSWER: B
+
+Какой тег обозначает ячейку-заголовок в таблице?
+A. <td>
+B. <tr>
+C. <th>
+D. <thead>
+ANSWER: C
+
+Какой тег используется для создания формы?
+A. <input>
+B. <form>
+C. <field>
+D. <submit>
+ANSWER: B
+
+Какой атрибут тега <form> определяет метод отправки данных?
+A. action
+B. method
+C. target
+D. enctype
+ANSWER: B
+
+Какой тип поля <input> используется для пароля?
+A. text
+B. password
+C. hidden
+D. secret
+ANSWER: B
+
+Что означает аббревиатура CSS?
+A. Computer Style Sheets
+B. Creative Style Sheets
+C. Cascading Style Sheets
+D. Colorful Style Sheets
+ANSWER: C
+
+Какой тег используется для подключения внешнего CSS-файла?
+A. <style>
+B. <css>
+C. <link>
+D. <script>
+ANSWER: C
+
+Какой атрибут тега <link> указывает путь к CSS-файлу?
+A. src
+B. type
+C. rel
+D. href
+ANSWER: D
+
+Какой селектор CSS выбирает элементы по их классу?
+A. .classname
+B. #classname
+C. *classname
+D. classname
+ANSWER: A
+
+Какой селектор CSS выбирает элемент по его идентификатору?
+A. .idname
+B. #idname
+C. *idname
+D. idname
+ANSWER: B
+
+Какое CSS-свойство задает цвет текста?
+A. background-color
+B. text-color
+C. font-color
+D. color
+ANSWER: D
+
+Какое CSS-свойство задает размер шрифта?
+A. text-size
+B. font-size
+C. size
+D. text-height
+ANSWER: B
+
+Какое CSS-свойство задает внешние отступы элемента?
+A. padding
+B. margin
+C. border
+D. spacing
+ANSWER: B
+
+Какое CSS-свойство задает внутренние отступы элемента?
+A. padding
+B. margin
+C. border
+D. indent
+ANSWER: A
+
+True/False: HTML-теги чувствительны к регистру.
+A. True
+B. False
+ANSWER: B
+
+True/False: Тег <br> используется для создания горизонтальной линии.
+A. True
+B. False
+ANSWER: B
+
+Какой тег используется для создания кнопки в форме?
+A. <input type="submit">
+B. <button>
+C. Оба варианта верны
+D. Ни один из вариантов
+ANSWER: C
+
+Какое CSS-свойство задает границу элемента?
+A. outline
+B. border
+C. frame
+D. edge
+ANSWER: B
+
+Какое значение атрибута target открывает ссылку в новой вкладке?
+A. _self
+B. _blank
+C. _parent
+D. _top
+ANSWER: B
